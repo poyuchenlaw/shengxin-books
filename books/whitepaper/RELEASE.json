@@ -1,0 +1,37 @@
+{
+  "id": "securatw-books:whitepaper",
+  "title": "理念：信任與責任",
+  "version": "2026.12.18-a47eec579f2b",
+  "preview_identity": "ef3609fa6e0fc0c970c3d3efc266ab6bb66a67372c40b9131f0f886348d9eb42",
+  "first_published": null,
+  "this_version_published": null,
+  "epub_modified_utc": "2026-12-18T14:53:39Z",
+  "live_observed_utc": "2026-12-21T18:13:09.248589+00:00",
+  "epub_url": "https://securatw.com/books/whitepaper.epub",
+  "html_urls": {
+    "books/whitepaper/text/index.md": "https://securatw.com/books/whitepaper/",
+    "books/whitepaper/text/our-journey.md": "https://securatw.com/books/whitepaper/our-journey/",
+    "books/whitepaper/text/mark.md": "https://securatw.com/books/whitepaper/mark/",
+    "books/whitepaper/text/groundwork.md": "https://securatw.com/books/whitepaper/groundwork/",
+    "books/whitepaper/text/principles.md": "https://securatw.com/books/whitepaper/principles/"
+  },
+  "sha256": {
+    "README.md": "288c1a67afdb88643decefd20fb506c9be0442c95aaaba056914a39c576eed33",
+    "books/whitepaper/CHANGELOG.md": "3b95c23d662b0ffae5dbb9bf2c21ffb9281ab6a39b7ee2c227c39399adb7d355",
+    "books/whitepaper/ERRATA.md": "061ea580f7754db73e6b0dc6d48b3c077c0d39a8b2d8cce0c9c299e0c68c36ea",
+    "books/whitepaper/text/groundwork.md": "90a8942a84e2997e6bf06212ec118e806807a9e23f130581976365f66282bf4a",
+    "books/whitepaper/text/index.md": "2ed9d9738751ae0f39b1e6da1df91e2a875b554d027e647e3401cf2ecd244e87",
+    "books/whitepaper/text/mark.md": "62b2a13cd7f75a0d28211c77be4a7a2c8735bbee68b8dabd2fe4b0147282df18",
+    "books/whitepaper/text/our-journey.md": "910d6290b68b1db3a1613936c12fab86dccb4efb2512d4e2be6fcb48c05ec732",
+    "books/whitepaper/text/principles.md": "83af7fb29d176b7549e91e6f7080ca1b7bd48f1f993d0ef89c2ecc552536eee2",
+    "books/whitepaper/whitepaper.epub": "a47eec579f2b589f07e6bcee309b3a22e84b62555ee5833299ee40d43df9ba7c",
+    "tools/verify_same_version.py": "e96644bca116a6222b29f28dbd7a16cc9b35e31c6dd909d8e126ac034443cd0f"
+  },
+  "text_sha256": {
+    "books/whitepaper/text/index.md": "97cfa18cf702c7ed6bd8515416adecbb4f4e75a699a9c453f0dd40b51740f8af",
+    "books/whitepaper/text/our-journey.md": "b4f6966634d6d6d180fb8f50528ee30bd81ba4c94457bcc2a4ff774fc554892c",
+    "books/whitepaper/text/mark.md": "6cac042a3db45e80243a5ee27896b9dcaa96aac22306d98f3ba0ecb89974a571",
+    "books/whitepaper/text/groundwork.md": "5f5e593df7e9ec60ac6105247a65e2fd7e14dfb68c5b258b400bdf8ba9676951",
+    "books/whitepaper/text/principles.md": "baf8b699619018dad7f410c362ef9459f2ac5c736c3efce94cabcd31a3c83d07"
+  }
+}
