@@ -6,7 +6,7 @@
   "first_published": null,
   "this_version_published": null,
   "epub_modified_utc": "2026-12-18T14:53:39Z",
-  "live_observed_utc": "2026-12-21T18:13:09.248589+00:00",
+  "live_observed_utc": "2026-12-25T06:10:06.214044+00:00",
   "epub_url": "https://securatw.com/books/whitepaper.epub",
   "html_urls": {
     "books/whitepaper/text/index.md": "https://securatw.com/books/whitepaper/",
@@ -16,7 +16,7 @@
     "books/whitepaper/text/principles.md": "https://securatw.com/books/whitepaper/principles/"
   },
   "sha256": {
-    "README.md": "288c1a67afdb88643decefd20fb506c9be0442c95aaaba056914a39c576eed33",
+    "README.md": "c63206273776f01eaa933f9ca6c7c4f1ed3b1228b4fb7bfe54db50e1df4fb09e",
     "books/whitepaper/CHANGELOG.md": "3b95c23d662b0ffae5dbb9bf2c21ffb9281ab6a39b7ee2c227c39399adb7d355",
     "books/whitepaper/ERRATA.md": "061ea580f7754db73e6b0dc6d48b3c077c0d39a8b2d8cce0c9c299e0c68c36ea",
     "books/whitepaper/text/groundwork.md": "90a8942a84e2997e6bf06212ec118e806807a9e23f130581976365f66282bf4a",
